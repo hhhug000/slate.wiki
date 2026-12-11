@@ -1,5 +1,3 @@
-# Files and Saving
-
 `core/files.py`, `core/images.py`, `window/documents.py` and `paths.py`.
 
 ## The model

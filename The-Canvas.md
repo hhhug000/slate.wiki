@@ -1,5 +1,3 @@
-# The Canvas
-
 `canvas/`. `InfiniteCanvas` is a `Gtk.DrawingArea` showing one page. It is composed of small objects, each with one job:
 
 | Attribute | Class | Job |

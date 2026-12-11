@@ -1,5 +1,3 @@
-# Widgets
-
 `widgets/`. These draw controls and report what the user did. They do not change page content.
 
 ## FloatingToolbar (toolbar.py)

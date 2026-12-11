@@ -1,5 +1,3 @@
-# Key Concepts
-
 Seven ideas explain most of the code.
 
 ## 1. World and screen coordinates

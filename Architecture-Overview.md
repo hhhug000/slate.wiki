@@ -1,5 +1,3 @@
-# Architecture Overview
-
 Slate is a single-process GTK application. Everything runs on the GTK main thread. There are no background threads.
 
 ## The layers

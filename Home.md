@@ -1,5 +1,3 @@
-# Slate
-
 Slate is an infinite-canvas whiteboard for Linux, made for notes, drawing and teaching with a drawing tablet. It is written in Python with GTK 4 and libadwaita, and uses no third-party Python packages beyond the GTK bindings.
 
 ## What it does

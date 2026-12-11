@@ -1,5 +1,3 @@
-# Tablet Setup and Troubleshooting
-
 Slate was developed with an XP-Pen Deco 01 V3 on KDE Plasma under Wayland, using the official XP-Pen driver. Other setups should work, but have had less use.
 
 ## Why tablets are awkward

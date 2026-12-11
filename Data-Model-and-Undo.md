@@ -1,5 +1,3 @@
-# Data Model and Undo
-
 `core/model.py` and `core/page.py`. Pure Python, no GTK.
 
 ## Items

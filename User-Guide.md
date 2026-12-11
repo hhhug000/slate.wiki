@@ -1,5 +1,3 @@
-# User Guide
-
 Shortcuts shown here are the defaults. All of them can be changed. See [Keyboard Shortcuts](Keyboard-Shortcuts).
 
 ## The window

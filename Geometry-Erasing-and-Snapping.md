@@ -1,5 +1,3 @@
-# Geometry, Erasing and Snapping
-
 `core/erasing.py`, `core/geometry.py`, `core/snapping.py`. Pure functions, well covered by tests.
 
 ## Hit testing

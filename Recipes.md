@@ -1,5 +1,3 @@
-# Recipes
-
 Step-by-step changes. Each code example has been applied to a copy of the project and tested.
 
 After any of them, run both test sets ([Testing](Testing)). Paths are under `src/slate/`.

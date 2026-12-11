@@ -1,5 +1,3 @@
-# Keyboard Shortcuts
-
 These are the defaults. Change any of them in **Preferences > Shortcuts** (Ctrl+comma).
 
 ## Tools

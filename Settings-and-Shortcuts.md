@@ -1,5 +1,3 @@
-# Settings and Shortcuts
-
 `core/settings.py`, `core/shortcuts.py`, `widgets/preferences.py`, `widgets/keys.py`, `window/preferences.py`.
 
 ## Options

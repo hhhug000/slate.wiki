@@ -1,5 +1,3 @@
-# Input and Pen Handling
-
 `canvas/input.py`, `pen/stylus.py`, `pen/clicks.py`.
 
 **This is the most delicate code in Slate. Do not change it without testing on a real tablet.** The automated tests imitate a pen, but cannot reproduce a driver.

@@ -1,5 +1,3 @@
-# Contributing
-
 ## Setup
 
 1. Install the system packages ([Installing and Running](Installing-and-Running)), plus `mutter` for the window tests.

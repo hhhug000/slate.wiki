@@ -1,5 +1,3 @@
-# Installing and Running
-
 ## Requirements
 
 - Linux with Wayland or X11

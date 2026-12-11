@@ -1,5 +1,3 @@
-# Rendering and Export
-
 `drawing/render.py`, `drawing/media.py`, `drawing/export.py` and `canvas/painting.py`.
 
 ## Drawing items

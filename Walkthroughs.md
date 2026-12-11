@@ -1,5 +1,3 @@
-# Walkthroughs
-
 Following real actions through the code is the fastest way to learn it. Open the files alongside. For what happens before any of these, from launch to the main loop, see [From Entry Point to Main Loop](From-Entry-Point-to-Main-Loop).
 
 ## Drawing a pen stroke

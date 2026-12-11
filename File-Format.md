@@ -1,5 +1,3 @@
-# File Format
-
 A `.slate` file is UTF-8 JSON. `core/storage.py` reads and writes it. The current version is **4** (`FILE_VERSION` in `constants.py`).
 
 ## Structure

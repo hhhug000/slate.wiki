@@ -1,5 +1,3 @@
-# The Window
-
 `window/`. `SlateWindow` would be enormous if it did everything, so each job is a small object that holds a reference to the window.
 
 | Attribute | Class | File |

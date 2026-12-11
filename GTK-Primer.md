@@ -1,5 +1,3 @@
-# GTK Primer
-
 Only what you need to read Slate. Skip this if you already know GTK 4.
 
 ## PyGObject

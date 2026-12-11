@@ -1,5 +1,3 @@
-# Design Decisions
-
 Why things are the way they are, so you can judge whether a reason still holds before changing them.
 
 ## One self-contained file per page

@@ -1,5 +1,3 @@
-# Module Index
-
 All paths are under `src/slate/`.
 
 ## Top level

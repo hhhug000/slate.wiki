@@ -1,5 +1,3 @@
-# From Entry Point to Main Loop
-
 What happens between typing `./run.py` and the window waiting for you to draw. Open the files beside this page and follow along.
 
 ## 1. Four ways in, one way on

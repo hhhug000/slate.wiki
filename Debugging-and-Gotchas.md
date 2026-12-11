@@ -1,5 +1,3 @@
-# Debugging and Gotchas
-
 ## First steps
 
 1. **Run from a terminal.** GTK prints errors from callbacks and carries on, so a silent "nothing happened" usually has a traceback there.

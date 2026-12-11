@@ -1,5 +1,3 @@
-# Known Limitations
-
 Honest list of what is missing or weak. Good places to start contributing.
 
 ## Data safety
