@@ -24,6 +24,7 @@ Honest list of what is missing or weak. Good places to start contributing.
 - Tabs are matched to pages by on-screen order, because libadwaita does not expose them.
 
 ## Interface
+- "Show in File Manager" relies on the desktop providing a file manager service (the standard `org.freedesktop.FileManager1` interface or the desktop portal). If there is none, Slate shows a message.
 - In a narrow window the toolbar can overlap the minimap.
 - The tooltip for unsaved tabs and the "changed outside Slate" message name Ctrl+S and Ctrl+Shift+S even if you rebound them.
 

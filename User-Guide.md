@@ -110,7 +110,7 @@ A useful pattern for annotating: import the PDF, add a new layer, and write on t
 
 **A page you have never saved is lost if Slate or the computer crashes.** Save at the start of a lesson.
 
-**Home** (Ctrl+H) lists recently used files. Click a card to open it. The three-line menu on a card offers Open, Rename, Remove from Home (the file is kept) and Delete File (moved to the trash). **Select** lets you act on several at once.
+**Home** (Ctrl+H) lists recently used files. Click a card to open it. The three-line menu on a card offers Open, Rename, Show in File Manager (opens your file manager with the file highlighted), Remove from Home (the file is kept) and Delete File (moved to the trash). **Select** lets you act on several at once.
 
 ## Sharing and exporting
 

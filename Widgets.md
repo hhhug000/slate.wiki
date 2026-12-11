@@ -39,9 +39,9 @@ The minimap shows all visible items and a box for the current view.
 
 ## HomeView (home.py)
 
-A `Gtk.FlowBox` of cards: New Page, Open File, then one per recent file with a thumbnail. It takes an `actions` object providing `new`, `browse`, `open`, `rename`, `delete`, `forget`, `migrate`. Files are identified by path.
+A `Gtk.FlowBox` of cards: New Page, Open File, then one per recent file with a thumbnail. It takes an `actions` object providing `new`, `browse`, `open`, `rename`, `reveal`, `delete`, `forget`, `migrate`. Files are identified by path.
 
-The per-card menu button is laid **over** the card, because a button cannot sit inside a button. Selection mode hides those menus and shows a bottom bar. The banner at the top appears while old-library pages remain.
+The per-card menu (Open, Rename, Show in File Manager, Remove from Home, Delete File) is a button laid **over** the card, because a button cannot sit inside a button. Each entry is a plain button, so a pen can use it. To add an entry, add a line to the list in `HomeView._menu_button` and a method to `HomeActions`. Selection mode hides those menus and shows a bottom bar. The banner at the top appears while old-library pages remain.
 
 ## PreferencesDialog (preferences.py)
 

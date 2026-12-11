@@ -71,7 +71,7 @@ Asks for a path, then writes PNG or PDF bytes, or a multi-page `.slate`. See [Re
 
 ## home.py and layers.py
 
-The Home view and Layers panel only report what was clicked. These classes act. `LayerActions._edit()` is the single route for layer changes: finish input, clear selection, change the page, repaint, save.
+The Home view and Layers panel only report what was clicked. These classes act. For example `HomeActions.reveal(path)` asks GTK's `Gtk.FileLauncher` to show a file in the desktop's file manager, and reports a failure with a message instead of raising. `LayerActions._edit()` is the single route for layer changes: finish input, clear selection, change the page, repaint, save.
 
 ## dialogs.py
 

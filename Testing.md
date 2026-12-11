@@ -74,7 +74,7 @@ GTK is asynchronous. Use `pump(seconds)` to let timers and animations run. Commo
 Check these by hand when you change related code:
 
 - A real tablet and its driver
-- The system's file and folder choosers
+- The system's file and folder choosers, and the file manager that "Show in File Manager" opens (the window test replaces `Gtk.FileLauncher` with a stand-in)
 - Dragging from another application
 - Copying from another application
 - Typing with an input method

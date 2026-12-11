@@ -34,6 +34,7 @@ Each of these caused a real bug while Slate was being built.
 
 ### Widgets
 
+- **Menus and popovers are separate surfaces.** To simulate a pen tap on something inside one, use the popover as the root (`tap_widget(item, root=popover)` in `tests/ui_driver.py`). Using the main window picks whatever is underneath.
 - `Gtk.Button.activate()` fires `clicked` only after about 250 ms. Emit `clicked` for an immediate response.
 - `Adw.ActionRow.activate()` returns nothing, so do not treat its result as failure and carry on.
 - `Gtk.DropDown` rows could not be activated from code, so pen users could not use one. Prefer toggle buttons.
